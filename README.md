@@ -49,7 +49,7 @@ Logo: `src/components/Logo.tsx` y `public/logo-sandin-3d.svg`.
 ## Supabase (formulario de contacto)
 
 1. Proyecto creado: **SANDIN_3D** (`amagtqwnuwzgdcrudpja`, región eu-west-1). La migración ya está aplicada.
-2. SQL Editor → pega y ejecuta `supabase/migrations/0001_leads.sql`
+2. Solo si algún día recreas el proyecto: SQL Editor → ejecuta `supabase/migrations/0001_leads.sql`
    (crea la tabla `leads` con RLS y el bucket privado `lead-files` para adjuntos).
 3. Copia `.env.example` a `.env.local` y rellena `SUPABASE_URL` y `SUPABASE_PUBLISHABLE_KEY`
    (Project Settings → API Keys). Gracias a RLS esa clave solo puede añadir consultas, no leerlas.
