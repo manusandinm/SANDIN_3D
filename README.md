@@ -48,18 +48,18 @@ Logo: `src/components/Logo.tsx` y `public/logo-sandin-3d.svg`.
 
 ## Supabase (formulario de contacto)
 
-1. Crea un proyecto en [supabase.com](https://supabase.com).
+1. Proyecto creado: **SANDIN_3D** (`amagtqwnuwzgdcrudpja`, región eu-west-1). La migración ya está aplicada.
 2. SQL Editor → pega y ejecuta `supabase/migrations/0001_leads.sql`
    (crea la tabla `leads` con RLS y el bucket privado `lead-files` para adjuntos).
-3. Copia `.env.example` a `.env.local` y rellena `SUPABASE_URL` y `SUPABASE_SERVICE_ROLE_KEY`
-   (Project Settings → API). La service role key solo se usa en el servidor.
+3. Copia `.env.example` a `.env.local` y rellena `SUPABASE_URL` y `SUPABASE_PUBLISHABLE_KEY`
+   (Project Settings → API Keys). Gracias a RLS esa clave solo puede añadir consultas, no leerlas.
 
 Las consultas aparecen en Supabase → Table Editor → `leads`.
 
 ## Desplegar en Vercel
 
 1. En [vercel.com](https://vercel.com) → *Add New Project* → importa este repositorio.
-2. En *Environment Variables* añade `SUPABASE_URL`, `SUPABASE_SERVICE_ROLE_KEY` y `NEXT_PUBLIC_SITE_URL`.
+2. En *Environment Variables* añade `SUPABASE_URL`, `SUPABASE_PUBLISHABLE_KEY` y `NEXT_PUBLIC_SITE_URL`.
 3. Deploy. Cada `git push` a `main` vuelve a desplegar automáticamente.
 
 ## Pendiente

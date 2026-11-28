@@ -1,5 +1,5 @@
 import { NextResponse } from "next/server";
-import { supabaseAdmin } from "@/lib/supabase";
+import { supabaseServer } from "@/lib/supabase";
 
 export const runtime = "nodejs";
 
@@ -36,7 +36,7 @@ export async function POST(req: Request) {
     return NextResponse.json({ error: "Debes aceptar la política de privacidad." }, { status: 422 });
   }
 
-  const supabase = supabaseAdmin();
+  const supabase = supabaseServer();
   if (!supabase) {
     console.warn("[contact] Supabase no configurado. Consulta recibida:", lead);
     return NextResponse.json(
