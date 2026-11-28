@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 330 60" font-family="Outfit, 'Segoe UI', Arial, sans-serif">
+  <path d="M30 6 54 18 30 30 6 18Z" fill="#f9b10b"/>
+  <path d="M6 28 30 40 54 28M6 38 30 50 54 38" fill="none" stroke="#111" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+  <text x="70" y="42" font-size="36" font-weight="800" letter-spacing="1.4" fill="#111">SANDIN <tspan fill="#f9b10b">3D</tspan></text>
+</svg>
